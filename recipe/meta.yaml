@@ -1,5 +1,5 @@
 {% set name = "dingo-gw" %}
-{% set version = "0.10.4" %}
+{% set version = "0.10.5" %}
 
 {% set python_max = "3.14" %}
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 832d1d483abafe9799cbb4c39acf38b21200d09d2ca0739472a759b45eb4771b
+  sha256: fe51a5f5fe32694d791dd97130934b32d5ca740395e27d7c2ff27be482f2bd1d
   patches:
     - no-lalsuite.patch
 
@@ -50,10 +50,10 @@ requirements:
   run:
     - astropy-base
     - bilby
-    - bilby_pipe
-    - configargparse
+    - bilby_pipe >=1.10.1
+    - configargparse <1.10
     - corner
-    - glasflow
+    - glasflow >=0.5.0
     - gwpy
     - h5py
     - matplotlib-base
