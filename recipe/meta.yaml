@@ -1,5 +1,5 @@
 {% set name = "dingo-gw" %}
-{% set version = "0.10.5" %}
+{% set version = "0.10.6" %}
 
 {% set python_max = "3.14" %}
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: fe51a5f5fe32694d791dd97130934b32d5ca740395e27d7c2ff27be482f2bd1d
+  sha256: 119a90252f564d8461ad7bb7fbb3e1ac67870b53184a41161a9656f0aef0cbb7
   patches:
     - no-lalsuite.patch
 
